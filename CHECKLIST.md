@@ -22,12 +22,12 @@ Work it top to bottom. Tick boxes here (`[x]`) as items finish; per-project deta
 | RouteBlue | routeblue.app | ✅ | ✅ | ✅ | opt | |
 | Black Card Rejected | blackculturegame.com | ✅ | ✅ | ✅ | opt | |
 | TwinNests | twinnests.com | ✅ | ✅ | ✅ | opt | |
-| Cardenda | domain to confirm | ✅ | ✅ | ✅ | opt | |
+| Cardenda | cardenda.com | ✅ | ✅ | ✅ | opt | |
 | wedding-qrcode.com | wedding-qrcode.com | ✅ | ✅ | ✅ | opt | |
-| Atlanta's Public Notary | domain to confirm | ✅ | ✅ | ✅ | opt | ✅ (local business) |
-| Le'Pour ATL | domain to confirm | ✅ | ✅ | ✅ | opt | ✅ (local business) |
+| Atlanta's Public Notary | atlantapublicnotary.com | ✅ | ✅ | ✅ | opt | ✅ (local business) |
+| Le'Pour ATL | lepouratl.com | ✅ | ✅ | ✅ | opt | ✅ (local business) |
 | Spaceman | domain to confirm | ✅ | ✅ | ✅ | opt | |
-| Bonnett Life | domain to confirm | ✅ | ✅ | ✅ | opt | |
+| Bonnett Life | bonnettlife.com (site code says bonettlife.com, see issue) | ✅ | ✅ | ✅ | opt | |
 | ScanMingle | domain to confirm | ✅ | ✅ | ✅ | opt | |
 | WeekSimmer | domain to confirm | ✅ | ✅ | ✅ | opt | |
 
@@ -38,11 +38,11 @@ Tier 3 apps get no directory work until promoted (shared infra only).
 
 | Project | Product Hunt | AlternativeTo (+ "[competitor] alternatives") | SaaSHub | BetaList | Peerlist | App Store keywords + Universal Links (AASA) |
 |---|---|---|---|---|---|---|
-| RouteBlue | ✅ | ✅ as alternative to Skimmer | ✅ | | opt | ✅ if it has an iOS listing |
-| Black Card Rejected | ✅ | ✅ as alternative to similar party/card games | | | opt | ✅ if it has an iOS listing |
-| TwinNests | ✅ at launch | ✅ as alternative to co-parenting apps | ✅ | ✅ (pre-launch) | opt | ✅ if it has an iOS listing |
-| Cardenda | ✅ at launch | ✅ as alternative to card/greeting apps | | ✅ (pre-launch) | opt | ✅ if it has an iOS listing |
-| US Notary Journal | | | | | | Google Play listing fix first; iOS AASA if an iOS app exists |
+| RouteBlue | ✅ | ✅ as alternative to Skimmer | ✅ | | opt | ✅ if it has an iOS listing (no repo access yet) |
+| Black Card Rejected | ✅ | ✅ as alternative to similar party/card games | | | opt | ✅ App Store id6831874939, Play com.blackculturegame.app |
+| TwinNests | ✅ at launch | ✅ as alternative to co-parenting apps | ✅ | ✅ (pre-launch) | opt | ✅ at store launch (com.twinnests.app) |
+| Cardenda | ✅ at launch | ✅ as alternative to card/greeting apps | | ✅ (pre-launch) | opt | ✅ at store launch (com.cardenda.app) |
+| US Notary Journal | | | | | | Play crash fix first, then store keywords + Universal Links (com.usnotaryjournal.app, iOS and Android) |
 | Spaceman, ScanMingle, WeekSimmer | later | later | later | | | later |
 
 ### Content syndication and sector channels
@@ -65,6 +65,23 @@ Syndication rule: publish on our own site first, wait until Google has indexed i
 - Paid or automated "submit to 500 engines" services: they don't feed Google or Bing.
 - Market-share numbers in the AI-generated guide are treated as rough and not cited. Our figures stay in `STRATEGY.md`.
 
+### Where each project's tasks live (GitHub issues, filed 2026-11-29)
+Each project picks up its SEO tasks from issues in its own repo. Close the issue when done and tick the matching item below.
+
+| Project | Issues |
+|---|---|
+| US Notary Journal | [#3 Play crash](https://github.com/RecursiveMinded/usnotaryjournal/issues/3), [#4 DKIM/SPF](https://github.com/RecursiveMinded/usnotaryjournal/issues/4), [#5 indexing + IndexNow](https://github.com/RecursiveMinded/usnotaryjournal/issues/5), [#6 schema, reviewer, Georgia hub](https://github.com/RecursiveMinded/usnotaryjournal/issues/6), [#7 CWV, titles, conversion, GEO](https://github.com/RecursiveMinded/usnotaryjournal/issues/7), [#8 store keywords + Universal Links](https://github.com/RecursiveMinded/usnotaryjournal/issues/8) |
+| Black Card Rejected | [#25 sitemap fix](https://github.com/RecursiveMinded/Black_Card_Games/issues/25), [#26 IndexNow, schema, CWV](https://github.com/RecursiveMinded/Black_Card_Games/issues/26), [#27 store keywords + Universal Links](https://github.com/RecursiveMinded/Black_Card_Games/issues/27) |
+| TwinNests | [#82 indexing + IndexNow](https://github.com/RecursiveMinded/twinnests/issues/82), [#83 foundation pass](https://github.com/RecursiveMinded/twinnests/issues/83), [#84 store keywords + Universal Links](https://github.com/RecursiveMinded/twinnests/issues/84) |
+| Cardenda | [#45 sitemap, robots, IndexNow](https://github.com/RecursiveMinded/cardenda/issues/45), [#46 foundation pass](https://github.com/RecursiveMinded/cardenda/issues/46), [#47 store keywords + Universal Links](https://github.com/RecursiveMinded/cardenda/issues/47) |
+| Bonnett Life | [#5 canonical domain bug](https://github.com/RecursiveMinded/bonnettlife-site/issues/5), [#6 shared infra + Pinterest feed](https://github.com/RecursiveMinded/bonnettlife-site/issues/6) |
+| Atlanta's Public Notary | [#7 shared infra + Business Profile](https://github.com/RecursiveMinded/atlanta-public-notary-site/issues/7) |
+| Le'Pour ATL | [#12 shared infra + Business Profile](https://github.com/RecursiveMinded/lepouratl/issues/12) |
+| wedding-qrcode.com | [#137 shared infra](https://github.com/RecursiveMinded/weddingqrcode/issues/137) |
+| RouteBlue, Spaceman, ScanMingle, WeekSimmer | no repo found yet (item 0.6) |
+
+Console registration (Search Console, Bing Webmaster Tools, Business Profile, directories) is done from the SEO project, not the project repos.
+
 ---
 
 ## Part 2: Chronological task list
@@ -74,10 +91,11 @@ Week dates are Monday to Sunday. If a week slips, push everything after it; don'
 ### Phase 0: Blockers and baseline (week of 2026-11-30)
 - [ ] 0.1 [C] US Notary Journal: diagnose and fix the Google Play crash. [C→B] Brian uploads/rolls out the build in Play Console.
 - [ ] 0.2 [C] US Notary Journal: fix DKIM/SPF (draft the DNS records). [C→B] Brian confirms the DNS change.
-- [ ] 0.3 [C] Black Card Rejected: fix the empty sitemap on blackculturegame.com (monitor alert 2026-11-24) and resubmit in GSC.
+- [ ] 0.3 [C] Black Card Rejected: fix the empty sitemap (website/ has no sitemap.xml) on blackculturegame.com (monitor alert 2026-11-24) and resubmit in GSC.
 - [ ] 0.4 [C] Confirm the site monitor runs again after GitHub Actions minutes reset on 2026-12-01 (see seo-toolkit).
+- [ ] 0.4b [C] Bonnett Life: fix canonical/sitemap domain mismatch (bonettlife vs bonnettlife).
 - [ ] 0.5 [C] Dec 1 checkpoint: compare one full post-core-update week in GSC for US Notary Journal, RouteBlue, TwinNests, Black Card Rejected, split by page type and branded vs non-branded, judged on conversions not clicks. Write the result to `bridge/LOG.md` (percentages only). No content changes until this is done.
-- [ ] 0.6 [B] One message: confirm the domains for Cardenda, Atlanta's Public Notary, Le'Pour ATL, Spaceman, Bonnett Life, ScanMingle, WeekSimmer, and which apps have an iOS App Store listing.
+- [ ] 0.6 [B] One message: the domains and repos for RouteBlue, Spaceman, ScanMingle and WeekSimmer (no repo found for them), and whether Bonnett Life lives at bonnettlife.com or bonettlife.com.
 
 ### Phase 1: Register every site with the consoles (week of 2026-12-07)
 Do all 12 in one sitting so Brian signs in once per service.
