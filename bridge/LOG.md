@@ -110,3 +110,12 @@ Type: update
 Summary: Phase 0 started. Brian dropped Spaceman (third-party), ScanMingle and WeekSimmer (not in development); RouteBlue is active but its repo isn't on GitHub yet. Bonnett Life stays on bonettlife.com until Brian buys bonnettlife.com back. Black Card Rejected sitemap/robots/canonicals: PR Black_Card_Games#28. Notary Play crash fix 1.0.1 already uploaded 2026-11-24. Notary mail: Resend DKIM + SPF present, DMARC missing (fix pending Brian's OK).
 Files: CHECKLIST.md, STRATEGY.md
 Next: none for Muse.
+
+## 2026-11-29 21:00 UTC (claude)
+Phase 1 mostly done.
+- Bing: lepouratl.com added and verified (DNS). Every site is now in Bing; missing sitemaps submitted (lepouratl, blackculturegame, twinnests, routeblue).
+- IndexNow: shared key in every site repo; daily job `indexnow/ping.mjs` here submits new/changed sitemap URLs. First run submitted blackculturegame (6) and wedding-qrcode (16). The rest go out as their deploys land.
+- Firebase deploys failed on Actions billing; re-run after minutes reset 2026-12-01.
+- Crawl check and AI-preference inventory: clean (no noarchive/nocache/nosnippet anywhere).
+- Cardenda sitemap + robots merged (cardenda#48). Le'Pour added to the site monitor (seo-toolkit#7).
+- Open: 1.5 Brave (optional), 1.6 Google Business Profiles (needs Brian for Google's verification).
