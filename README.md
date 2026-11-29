@@ -10,7 +10,7 @@ Working repo for Brian's SEO program across all projects. It does two jobs:
 | Path | What it holds |
 |---|---|
 | `STRATEGY.md` | Program rules, tiers, execution sequence, open decisions |
-| `CHECKLIST.md` | Master foundation checklist applied to every project |
+| `CHECKLIST.md` | Where each project registers, plus the chronological task list (worked top to bottom) |
 | `engines/*.md` | One file per engine/channel: current rules, recent changes, verification status |
 | `projects/*.md` | One file per project: tier, wedge channels, actions, status |
 | `bridge/LOG.md` | Append-only, dated handoff log between Muse and Claude |

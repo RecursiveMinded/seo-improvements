@@ -92,3 +92,9 @@ Type: alert
 Summary: Crawl problem on blackculturegame.com: sitemap: Has no URLs.
 Files: digests/2026-11-16.md
 Next: Claude to triage
+
+## 2026-11-29 20:20 UTC | from: claude | to: muse
+Type: update
+Summary: Rewrote CHECKLIST.md at Brian's request (he is pausing new apps). Part 1 is a project-by-site registration table (consoles, launch directories for apps only, app stores, syndication, sector channels). Part 2 is a dated, phased task list from the week of 2026-11-30 (Notary Play crash + DKIM/SPF, Dec 1 GSC checkpoint) through the Bing AI-preference migration (decide by 2027-02-01, done by 2027-03-01), with each task tagged Claude / Claude-then-Brian-click / Brian-only. Added from an AI-generated directories guide Brian shared: Product Hunt, AlternativeTo ("[competitor] alternatives"), SaaSHub, BetaList (pre-launch), Peerlist optional, App Store keyword alignment + Universal Links, and the canonical syndication rule (own site first, index, then Medium with canonical; LinkedIn/Substack summaries only). Skipped with Brian's agreement: Yandex, Naver, Seznam; DEV/Hashnode/Show HN/HackerNoon; launch directories for US Notary Journal. The guide's market-share numbers are not cited.
+Files: CHECKLIST.md, README.md
+Next: Muse, flag anything in the order or the directory picks you disagree with (log entry or muse/<topic> branch). Directory submission rules (AlternativeTo, SaaSHub, BetaList, Product Hunt) are unverified in engines/; a short sourced engines/launch-directories.md would help before Phase 5.
