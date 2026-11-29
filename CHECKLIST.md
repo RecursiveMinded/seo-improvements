@@ -95,14 +95,14 @@ Week dates are Monday to Sunday. If a week slips, push everything after it; don'
 
 ### Phase 1: Register every site with the consoles (week of 2026-12-07)
 Do all of them in one sitting so Brian signs in once per service.
-- [ ] 1.1 [C→B] Google Search Console: add any missing properties (domain property), verify, submit sitemap. Brian: sign in once.
-- [ ] 1.2 [C→B] Bing Webmaster Tools: "Import from GSC" for all properties in one go, submit sitemaps. Brian: sign in once.
-- [ ] 1.3 [C] IndexNow: host the key file at each site root and ping on publish/update (wire into each site's deploy).
-- [ ] 1.4 [C] Crawl check on all sites: robots.txt, no stray noindex, canonical-only sitemaps with accurate lastmod, no noarchive/nocache/nosnippet on pages we want found.
+- [x] 1.1 [C→B] Google Search Console: all live sites verified with sitemaps (2026-11-29). Cardenda sitemap merged (cardenda#48); submit after its next deploy.
+- [x] 1.2 [C→B] Bing Webmaster Tools: every site is in Bing (lepouratl.com added + DNS-verified 2026-11-29). Sitemaps submitted 2026-11-29 for lepouratl, blackculturegame, twinnests, routeblue; Notary, Bonnett, Atlanta notary, wedding-qrcode already had them. Cardenda after deploy.
+- [x] 1.3 [C] IndexNow: one shared key, file merged in every site repo (2026-11-29). `indexnow/ping.mjs` runs daily in this repo (free Actions), submitting new/changed sitemap URLs. Live now: blackculturegame, wedding-qrcode. Waiting on deploys: Firebase sites (Actions minutes reset 2026-12-01, re-run deploys), RouteBlue (`scripts/deploy.sh`), Cardenda (firebase deploy), TwinNests (Cloudflare Pages).
+- [x] 1.4 [C] (2026-11-29, from the repos: noindex only on private/utility pages such as admin, login, portal, 404, thank-you, app shell; no noarchive/nocache/nosnippet anywhere) Crawl check on all sites: robots.txt, no stray noindex, canonical-only sitemaps with accurate lastmod, no noarchive/nocache/nosnippet on pages we want found.
 - [ ] 1.5 [C] Brave Search URL submit for the Tier 1 and Tier 2 sites (optional, a few minutes).
 - [ ] 1.6 [C→B] Google Business Profile for Atlanta's Public Notary and Le'Pour ATL: Claude fills the profiles; Brian completes Google's verification (postcard, call or video).
-- [ ] 1.7 [C] Add Cardenda and the confirmed Tier 3 domains to the site monitor config (seo-toolkit).
-- [ ] 1.8 [C] Bing AI-preference inventory: list every page with noarchive/nocache across all sites for Phase 8.
+- [x] 1.7 [C] Site monitor covers every site; Le'Pour ATL added (seo-toolkit#7, 2026-11-29).
+- [x] 1.8 [C] Bing AI-preference inventory: none. No page on any site uses noarchive, nocache or nosnippet (2026-11-29).
 
 ### Phase 2: US Notary Journal foundation (week of 2026-12-14)
 - [ ] 2.1 [C] Schema: Organization + WebSite site-wide; Article with author and reviewer on statute pages; FAQ where it fits.
