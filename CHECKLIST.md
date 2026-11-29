@@ -35,7 +35,7 @@ Tier 3 apps get no directory work until promoted (shared infra only).
 
 | Project | Product Hunt | AlternativeTo (+ "[competitor] alternatives") | SaaSHub | BetaList | Peerlist | App Store keywords + Universal Links (AASA) |
 |---|---|---|---|---|---|---|
-| RouteBlue | ✅ | ✅ as alternative to Skimmer | ✅ | | opt | ✅ if it has an iOS listing (no repo access yet) |
+| RouteBlue | ✅ | ✅ as alternative to Skimmer | ✅ | | opt | ✅ com.routeblue.app (assetlinks done; AASA to add) |
 | Black Card Rejected | ✅ | ✅ as alternative to similar party/card games | | | opt | ✅ App Store id6831874939, Play com.blackculturegame.app |
 | TwinNests | ✅ at launch | ✅ as alternative to co-parenting apps | ✅ | ✅ (pre-launch) | opt | ✅ at store launch (com.twinnests.app) |
 | Cardenda | ✅ at launch | ✅ as alternative to card/greeting apps | | ✅ (pre-launch) | opt | ✅ at store launch (com.cardenda.app) |
@@ -74,7 +74,7 @@ Each project picks up its SEO tasks from issues in its own repo. Close the issue
 | Atlanta's Public Notary | [#7 shared infra + Business Profile](https://github.com/RecursiveMinded/atlanta-public-notary-site/issues/7) |
 | Le'Pour ATL | [#12 shared infra + Business Profile](https://github.com/RecursiveMinded/lepouratl/issues/12) |
 | wedding-qrcode.com | [#137 shared infra](https://github.com/RecursiveMinded/weddingqrcode/issues/137) |
-| RouteBlue | repo not found on GitHub yet (item 0.6) |
+| RouteBlue | [#1 foundation pass](https://github.com/RecursiveMinded/routeblue/issues/1), [#2 vs-Skimmer data + test](https://github.com/RecursiveMinded/routeblue/issues/2), [#3 store keywords + Universal Links](https://github.com/RecursiveMinded/routeblue/issues/3). Work in `website/`, deploy with `scripts/deploy.sh`; `main` is live, `next` awaits Apple. |
 
 Console registration (Search Console, Bing Webmaster Tools, Business Profile, directories) is done from the SEO project, not the project repos.
 
@@ -91,7 +91,7 @@ Week dates are Monday to Sunday. If a week slips, push everything after it; don'
 - [ ] 0.4 [C] Confirm the site monitor runs again after GitHub Actions minutes reset on 2026-12-01 (see seo-toolkit).
 - [ ] 0.4b [C] Bonnett Life: bonettlife.com is correct for now; switch to bonnettlife.com when Brian buys it back (bonnettlife-site #5).
 - [ ] 0.5 [C] Dec 1 checkpoint: compare one full post-core-update week in GSC for US Notary Journal, RouteBlue, TwinNests, Black Card Rejected, split by page type and branded vs non-branded, judged on conversions not clicks. Write the result to `bridge/LOG.md` (percentages only). No content changes until this is done.
-- [ ] 0.6 [B] Tell Claude where RouteBlue's code lives (no GitHub repo found).
+- [x] 0.6 RouteBlue code is in RecursiveMinded/routeblue (Brian, 2026-11-29).
 
 ### Phase 1: Register every site with the consoles (week of 2026-12-07)
 Do all of them in one sitting so Brian signs in once per service.
@@ -121,7 +121,7 @@ Do all of them in one sitting so Brian signs in once per service.
 
 ### Phase 4: RouteBlue foundation (week of 2026-12-28)
 - [ ] 4.1 [C] Foundation items: schema (SoftwareApplication), topical hub, CWV, titles/meta, conversion tracking.
-- [ ] 4.2 [C] /skimmer-alternative/: add a dated pricing dataset and an original hands-on test. [B] Brian supplies real route photos.
+- [ ] 4.2 [C] vs-skimmer page: add a dated pricing dataset and an original hands-on test. [B] Brian supplies real route photos.
 - [ ] 4.3 [C] If iOS listing: align App Store name, subtitle and keywords with site keywords; add apple-app-site-association (Universal Links). [C→B] Brian submits the App Store metadata update.
 - [ ] 4.4 [C] Publish the first how-to on routeblue.app; after indexing, import to Medium with canonical.
 
@@ -177,7 +177,7 @@ For wedding-qrcode.com, Atlanta's Public Notary, Bonnett Life, Le'Pour ATL.
 **Every month**
 - [C] Bing Webmaster Tools AI Performance report (US Notary Journal first).
 - [C] YouTube Studio Research tab for RouteBlue video topics.
-- [C] Check AlternativeTo, SaaSHub and Product Hunt listings are still accurate; refresh dated pricing on /skimmer-alternative/.
+- [C] Check AlternativeTo, SaaSHub and Product Hunt listings are still accurate; refresh dated pricing on vs-skimmer page.
 - [C] Syndicate one indexed article per syndicating project (rule above).
 
 **Every quarter**
