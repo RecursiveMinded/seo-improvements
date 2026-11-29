@@ -86,7 +86,7 @@ Week dates are Monday to Sunday. If a week slips, push everything after it; don'
 
 ### Phase 0: Blockers and baseline (week of 2026-11-30)
 - [ ] 0.1 [C] US Notary Journal: diagnose and fix the Google Play crash. Fix is in (1.0.1, ManageDataLauncherActivity) and the bundle was uploaded 2026-11-24. [B] Brian: Play Console > Publishing overview > "Send changes for review" if it's still waiting.
-- [ ] 0.2 [C] US Notary Journal: fix DKIM/SPF. Checked 2026-11-29: Resend DKIM and send-subdomain SPF are in place; DMARC record is missing. [C→B] Brian approves adding the DMARC record.
+- [x] 0.2 [C] US Notary Journal mail: Resend DKIM and send-subdomain SPF already in place; DMARC added 2026-11-29 (`_dmarc` TXT `v=DMARC1; p=none; rua=mailto:support@usnotaryjournal.com`), verified live. Later: move to p=quarantine after a few weeks of clean reports.
 - [x] 0.3 [C] Black Card Rejected: sitemap, robots, canonicals (Black_Card_Games#28, merged 2026-11-29); sitemap submitted in GSC (6 pages discovered). Bing submit moves to Phase 1.
 - [ ] 0.4 [C] Confirm the site monitor runs again after GitHub Actions minutes reset on 2026-12-01 (see seo-toolkit).
 - [ ] 0.4b [C] Bonnett Life: bonettlife.com is correct for now; switch to bonnettlife.com when Brian buys it back (bonnettlife-site #5).
