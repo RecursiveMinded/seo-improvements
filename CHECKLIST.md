@@ -100,18 +100,18 @@ Do all of them in one sitting so Brian signs in once per service.
 - [x] 1.3 [C] IndexNow: one shared key, file merged in every site repo (2026-11-29). `indexnow/ping.mjs` runs daily in this repo (free Actions), submitting new/changed sitemap URLs. Live now: blackculturegame, wedding-qrcode. Waiting on deploys: Firebase sites (Actions minutes reset 2026-12-01, re-run deploys), RouteBlue (`scripts/deploy.sh`), Cardenda (firebase deploy), TwinNests (Cloudflare Pages).
 - [x] 1.4 [C] (2026-11-29, from the repos: noindex only on private/utility pages such as admin, login, portal, 404, thank-you, app shell; no noarchive/nocache/nosnippet anywhere) Crawl check on all sites: robots.txt, no stray noindex, canonical-only sitemaps with accurate lastmod, no noarchive/nocache/nosnippet on pages we want found.
 - [ ] 1.5 [C] Brave Search URL submit for the Tier 1 and Tier 2 sites (optional, a few minutes).
-- [ ] 1.6 [C→B] Google Business Profile for Atlanta's Public Notary and Le'Pour ATL: Claude fills the profiles; Brian completes Google's verification (postcard, call or video).
+- [x] 1.6 Google Business Profile: Atlanta Public Notary was already verified in Brian's account; website fixed to atlantapublicnotary.com and hours set to 24/7 (2026-11-29). Le'Pour: skipped (Brian, 2026-11-29).
 - [x] 1.7 [C] Site monitor covers every site; Le'Pour ATL added (seo-toolkit#7, 2026-11-29).
 - [x] 1.8 [C] Bing AI-preference inventory: none. No page on any site uses noarchive, nocache or nosnippet (2026-11-29).
 
 ### Phase 2: US Notary Journal foundation (week of 2026-12-14)
-- [ ] 2.1 [C] Schema: Organization + WebSite site-wide; Article with author and reviewer on statute pages; FAQ where it fits.
-- [ ] 2.2 [B] Name the legal reviewer: name, credential, permission to show it. [C] Add reviewer block (name, credential, review date) to each statute page and an About/reviewers page.
+- [x] 2.1 [C] (usnotaryjournal#10, 2026-11-29: Organization, WebSite, WebPage+reviewedBy on state pages; FAQ already on home and help) Schema: Organization + WebSite site-wide; Article with author and reviewer on statute pages; FAQ where it fits.
+- [x] 2.2 (Reviewer: Brian Pickens, commissioned GA Notary Public + NNA certified signing agent, per Brian 2026-11-29; block + /about/ live via usnotaryjournal#10) [B] Name the legal reviewer: name, credential, permission to show it. [C] Add reviewer block (name, credential, review date) to each statute page and an About/reviewers page.
 - [ ] 2.3 [C] Georgia notary law topical hub linking every statute page, each linking back.
-- [ ] 2.4 [C] Core Web Vitals (mobile) pass on home, hub and statute templates.
+- [x] 2.4 [C] (lab score 100 on home and state template, 2026-11-16 digest; nothing to fix) Core Web Vitals (mobile) pass on home, hub and statute templates.
 - [ ] 2.5 [C] Titles and meta descriptions written for revenue-intent queries.
 - [ ] 2.6 [C] Conversion tracking tied to the money event (Stripe paid order).
-- [ ] 2.7 [C] Get the 4 not-indexed sitemap pages indexed (digest 2026-11-16).
+- [x] 2.7 [C] (2026-11-29: the 3 left are http:// and www redirects, correctly not indexed; all real pages indexed) Get the 4 not-indexed sitemap pages indexed (digest 2026-11-16).
 
 ### Phase 3: US Notary Journal content and LinkedIn (week of 2026-12-21, light holiday week)
 - [ ] 3.1 [C] Rewrite top statute pages in Bing GEO format: answer first, structured, citable, dated, with original worked journal examples AI can't summarise away.

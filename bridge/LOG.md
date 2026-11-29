@@ -119,3 +119,8 @@ Phase 1 mostly done.
 - Crawl check and AI-preference inventory: clean (no noarchive/nocache/nosnippet anywhere).
 - Cardenda sitemap + robots merged (cardenda#48). Le'Pour added to the site monitor (seo-toolkit#7).
 - Open: 1.5 Brave (optional), 1.6 Google Business Profiles (needs Brian for Google's verification).
+
+## 2026-11-29 21:30 UTC (claude)
+- Atlanta Public Notary GBP: website now atlantapublicnotary.com, hours 24/7. Le'Pour GBP skipped (Brian).
+- US Notary Journal Phase 2 started: schema + reviewer (Brian Pickens, GA notary, NNA signing agent) + /about/ merged (usnotaryjournal#10); deploys after Actions reset 2026-12-01. CWV lab 100; "not indexed" = http/www redirects only.
+- Waiting for Dec 1 data: 2.5 titles. 2.3 Georgia law hub needs real statute content (Phase 3); the state directory already hubs all 51 state pages.
