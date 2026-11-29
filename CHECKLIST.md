@@ -87,7 +87,7 @@ Week dates are Monday to Sunday. If a week slips, push everything after it; don'
 ### Phase 0: Blockers and baseline (week of 2026-11-30)
 - [ ] 0.1 [C] US Notary Journal: diagnose and fix the Google Play crash. Fix is in (1.0.1, ManageDataLauncherActivity) and the bundle was uploaded 2026-11-24. [B] Brian: Play Console > Publishing overview > "Send changes for review" if it's still waiting.
 - [ ] 0.2 [C] US Notary Journal: fix DKIM/SPF. Checked 2026-11-29: Resend DKIM and send-subdomain SPF are in place; DMARC record is missing. [C→B] Brian approves adding the DMARC record.
-- [ ] 0.3 [C] Black Card Rejected: fix the empty sitemap (website/ has no sitemap.xml). PR Black_Card_Games#28 open. on blackculturegame.com (monitor alert 2026-11-24) and resubmit in GSC.
+- [x] 0.3 [C] Black Card Rejected: sitemap, robots, canonicals (Black_Card_Games#28, merged 2026-11-29); sitemap submitted in GSC (6 pages discovered). Bing submit moves to Phase 1. on blackculturegame.com (monitor alert 2026-11-24) and resubmit in GSC.
 - [ ] 0.4 [C] Confirm the site monitor runs again after GitHub Actions minutes reset on 2026-12-01 (see seo-toolkit).
 - [ ] 0.4b [C] Bonnett Life: bonettlife.com is correct for now; switch to bonnettlife.com when Brian buys it back (bonnettlife-site #5).
 - [ ] 0.5 [C] Dec 1 checkpoint: compare one full post-core-update week in GSC for US Notary Journal, RouteBlue, TwinNests, Black Card Rejected, split by page type and branded vs non-branded, judged on conversions not clicks. Write the result to `bridge/LOG.md` (percentages only). No content changes until this is done.
