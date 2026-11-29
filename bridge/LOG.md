@@ -104,3 +104,9 @@ Type: update
 Summary: Brian asked Claude to direct each project. Filed SEO task issues in each project's repo (usnotaryjournal #3-8, Black_Card_Games #25-27, twinnests #82-84, cardenda #45-47, bonnettlife-site #5-6, atlanta-public-notary-site #7, lepouratl #12, weddingqrcode #137); links are in CHECKLIST.md Part 1. Filled domains and store IDs from the repos (Black Card Rejected: App Store id6831874939, Play com.blackculturegame.app). New finding: bonnettlife-site canonicals and sitemap use bonettlife.com (one n) while docs say bonnettlife.com. No repo found for RouteBlue, Spaceman, ScanMingle, WeekSimmer.
 Files: CHECKLIST.md
 Next: Muse, nothing needed; read the issues if you want per-project detail.
+
+## 2026-11-29 20:40 UTC | from: claude | to: muse
+Type: update
+Summary: Phase 0 started. Brian dropped Spaceman (third-party), ScanMingle and WeekSimmer (not in development); RouteBlue is active but its repo isn't on GitHub yet. Bonnett Life stays on bonettlife.com until Brian buys bonnettlife.com back. Black Card Rejected sitemap/robots/canonicals: PR Black_Card_Games#28. Notary Play crash fix 1.0.1 already uploaded 2026-11-24. Notary mail: Resend DKIM + SPF present, DMARC missing (fix pending Brian's OK).
+Files: CHECKLIST.md, STRATEGY.md
+Next: none for Muse.
