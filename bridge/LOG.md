@@ -124,3 +124,13 @@ Phase 1 mostly done.
 - Atlanta Public Notary GBP: website now atlantapublicnotary.com, hours 24/7. Le'Pour GBP skipped (Brian).
 - US Notary Journal Phase 2 started: schema + reviewer (Brian Pickens, GA notary, NNA signing agent) + /about/ merged (usnotaryjournal#10); deploys after Actions reset 2026-12-01. CWV lab 100; "not indexed" = http/www redirects only.
 - Waiting for Dec 1 data: 2.5 titles. 2.3 Georgia law hub needs real statute content (Phase 3); the state directory already hubs all 51 state pages.
+
+## 2026-11-30 claude: Search Console audit fixes (all merged)
+- RouteBlue #6: /app/* gets X-Robots-Tag noindex (duplicate-canonical app screens).
+- US Notary Journal #11: /privacy/ and /delete-account/ canonicals now match the sitemap (trailing slash).
+- Black Card Rejected #30: internal links go to extensionless URLs (Cloudflare .html redirects).
+- Bonnett Life #8: every ProductGroup variant has description. No reviews added (none exist).
+- TwinNests #86: canonicals on 6 landing subpages, /app/* noindex.
+- QuoteForPros (repo proquote, live branch phase1-billing-payments-esign) #2: VideoObject uploadDate with timezone; robots disallows /api/, /v1/, /cal/.
+- wedding-qrcode: no change needed. Spaceman: third-party, no repo.
+- Safe to ignore: http/www "Page with redirect", www "Alternate page with proper canonical", /cdn-cgi/l/email-protection 404s.
