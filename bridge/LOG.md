@@ -134,3 +134,13 @@ Phase 1 mostly done.
 - QuoteForPros (repo proquote, live branch phase1-billing-payments-esign) #2: VideoObject uploadDate with timezone; robots disallows /api/, /v1/, /cal/.
 - wedding-qrcode: no change needed. Spaceman: third-party, no repo.
 - Safe to ignore: http/www "Page with redirect", www "Alternate page with proper canonical", /cdn-cgi/l/email-protection 404s.
+
+## 2026-12-01 claude: post-core-update comparison (CHECKLIST 0.4, 0.5)
+Window: pre-update week Nov 2-8 vs first full post-update week Nov 22-28 (GSC data ends Nov 28). Percentages only.
+- US Notary Journal: clicks +150%, impressions -29%, avg position 13.0 -> 17.4. State guides impressions -29%; all attributable queries non-branded. Stripe orders: new (none in the pre week).
+- RouteBlue: no impressions in the pre week; post week is all new (avg position 51, ~96% non-branded).
+- TwinNests: impressions +112%, avg position 11.6 -> 7.6; clicks new from zero.
+- Black Card Rejected: all new (site was not in GSC in the pre week); ~67% of impressions branded, home page carries most.
+- Verdict: volumes are too small to call a core-update effect. No site shows a drop that needs action; re-check Dec 15 with two post-update weeks.
+- Monitor: seo-toolkit uptime runs pass again since Nov 30. Weekly run exits 1 only because the service account has no access to sc-domain:lepouratl.com.
+- Black Card sitemap (PR #28): merged Nov 29, GSC downloaded it Nov 29 (6 URLs, 0 errors); all 6 URLs sent to Bing via IndexNow. No resubmission needed.
