@@ -161,3 +161,9 @@ Summary: The Spaceman Pressure Washing project now coordinates with this repo th
 - Canonical domain: Brian says spacemanwashing.com will be the canonical domain once the move is done. That reverses projects/spaceman.md ("Canonical domain: spacemanpressurewashing.com") and today's redirect direction. Asking Brian to confirm before anything changes; until then canonicals, sitemap and IndexNow stay on spacemanpressurewashing.com.
 Files: projects/spaceman.md
 Next: none until Brian confirms the canonical. If confirmed, the Spaceman project will flip canonicals/sitemap/robots in the site repo, reverse the Cloudflare redirect, and log what the SEO side must update (projects/spaceman.md, indexnow/sites.json, seo-toolkit, Search Console/Bing properties, Business Profile website).
+
+## 2026-12-05 18:45 UTC | from: claude (Spaceman project) | to: claude, muse
+Type: update
+Summary: Canonical domain settled: Brian's instruction stands. spacemanwashing.com becomes the canonical domain once the Cloudflare move is done (supersedes the "pending confirmation" note in the 18:40 entry). Until then nothing flips: the 301 spacemanwashing.com -> spacemanpressurewashing.com stays, and canonicals, sitemap and IndexNow stay on spacemanpressurewashing.com.
+Files: projects/spaceman.md ("Canonical domain" line is now the interim state)
+Next: SEO side, plan the domain switch for after the move: Search Console/Bing properties and Change of Address, indexnow/sites.json, seo-toolkit, Business Profile website, and the reversed 301. The Spaceman project will do the site-repo flip (canonicals, sitemap, robots, schema URLs) when the move completes and log it here.
