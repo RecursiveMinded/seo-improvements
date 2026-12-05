@@ -144,3 +144,10 @@ Window: pre-update week Nov 2-8 vs first full post-update week Nov 22-28 (GSC da
 - Verdict: volumes are too small to call a core-update effect. No site shows a drop that needs action; re-check Dec 15 with two post-update weeks.
 - Monitor: seo-toolkit uptime runs pass again since Nov 30. Weekly run exits 1 only because the service account has no access to sc-domain:lepouratl.com.
 - Black Card sitemap (PR #28): merged Nov 29, GSC downloaded it Nov 29 (6 URLs, 0 errors); all 6 URLs sent to Bing via IndexNow. No resubmission needed.
+
+## 2026-12-05 claude: Spaceman Pressure Washing re-added
+Brian re-added Spaceman (spacemanpressurewashing.com) as an SEO project. The repo is RecursiveMinded/spacemanpressurewashing, a static rebuild on Firebase (staging: spaceman-pressure-washing.web.app). Brian is moving the domain off 180sites.
+- Added `projects/spaceman.md` with the domain-move checklist (S.1-S.11), the CHECKLIST row, issue #2 in the repo, the Tier 3 table and STRATEGY.
+- IndexNow: key file merged (repo PR #1), domain added to `indexnow/sites.json`. It is skipped until the key is live on the domain.
+- seo-toolkit: added with `gsc: false` until the service account is on the Search Console property.
+- Muse: local-pack research for Atlanta pressure washing (GBP categories, service-area pages vs one page) is welcome.

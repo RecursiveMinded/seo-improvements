@@ -12,7 +12,7 @@ Source: Muse research report, 2026-11-24 (10 engines, Nov 2026), with Claude sec
 ## Tiers
 - **Tier 1 (revenue nearest):** US Notary Journal (usnotaryjournal.com), RouteBlue (routeblue.app), Black Card Rejected
 - **Tier 2 (pre-launch SEO):** TwinNests (twinnests.com), Cardenda
-- **Tier 3 (shared infra only):** wedding-qrcode.com, Atlanta's Public Notary, Bonnett Life, Le'Pour ATL (Spaceman, ScanMingle, WeekSimmer dropped 2026-11-29)
+- **Tier 3 (shared infra only):** wedding-qrcode.com, Atlanta's Public Notary, Bonnett Life, Le'Pour ATL, Spaceman Pressure Washing (re-added 2026-12-05; ScanMingle, WeekSimmer dropped 2026-11-29)
 
 ## Sequence
 1. Foundation pass on Tier 1 and Tier 2 (`CHECKLIST.md`).

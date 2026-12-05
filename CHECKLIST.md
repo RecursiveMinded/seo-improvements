@@ -1,6 +1,6 @@
 # Master checklist: where to register, then what to do in order
 
-Rewritten 2026-11-29 by Claude. Brian is pausing new apps, so this covers only the existing projects. Dropped 2026-11-29 (Brian): Spaceman (third-party), ScanMingle and WeekSimmer (not in development).
+Rewritten 2026-11-29 by Claude. Brian is pausing new apps, so this covers only the existing projects. Dropped 2026-11-29 (Brian): ScanMingle and WeekSimmer (not in development). Spaceman Pressure Washing re-added 2026-12-05 (Brian); see `projects/spaceman.md`.
 Work it top to bottom. Tick boxes here (`[x]`) as items finish; per-project detail stays in `projects/*.md`.
 
 **Who does it**
@@ -73,6 +73,7 @@ Each project picks up its SEO tasks from issues in its own repo. Close the issue
 | Bonnett Life | [#5 move to bonnettlife.com later](https://github.com/RecursiveMinded/bonnettlife-site/issues/5), [#6 shared infra + Pinterest feed](https://github.com/RecursiveMinded/bonnettlife-site/issues/6) |
 | Atlanta's Public Notary | [#7 shared infra + Business Profile](https://github.com/RecursiveMinded/atlanta-public-notary-site/issues/7) |
 | Le'Pour ATL | [#12 shared infra + Business Profile](https://github.com/RecursiveMinded/lepouratl/issues/12) |
+| Spaceman Pressure Washing | [#2 domain move + local SEO](https://github.com/RecursiveMinded/spacemanpressurewashing/issues/2) (`projects/spaceman.md`). Firebase; canonical spacemanpressurewashing.com. |
 | wedding-qrcode.com | [#137 shared infra](https://github.com/RecursiveMinded/weddingqrcode/issues/137) |
 | RouteBlue | [#1 foundation pass](https://github.com/RecursiveMinded/routeblue/issues/1), [#2 vs-Skimmer data + test](https://github.com/RecursiveMinded/routeblue/issues/2), [#3 store keywords + Universal Links](https://github.com/RecursiveMinded/routeblue/issues/3). Work in `website/`, deploy with `scripts/deploy.sh`; `main` is live, `next` awaits Apple. |
 
@@ -154,7 +155,7 @@ Do all of them in one sitting so Brian signs in once per service.
 - [ ] 8.3 [C] Verify in Bing Webmaster Tools before 2027-03-01 and log it.
 
 ### Phase 9: Tier 3 shared infra (weeks of 2027-02-01 to 2027-02-15)
-For wedding-qrcode.com, Atlanta's Public Notary, Bonnett Life, Le'Pour ATL.
+For wedding-qrcode.com, Atlanta's Public Notary, Bonnett Life, Le'Pour ATL, Spaceman Pressure Washing (its domain move, S.1-S.6 in `projects/spaceman.md`, comes first, as soon as Brian's move is underway).
 - [ ] 9.1 [C] Schema (LocalBusiness for the two Atlanta businesses, SoftwareApplication for the apps, Organization/WebSite for all).
 - [ ] 9.2 [C] Core Web Vitals pass on each home page.
 - [ ] 9.3 [C] Yahoo/Scout referral baseline in analytics.

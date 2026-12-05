@@ -1,6 +1,6 @@
 # Tier 3 projects (shared infra only)
 
-wedding-qrcode.com, Atlanta's Public Notary, Spaceman, Bonnett Life, ScanMingle, WeekSimmer, Le'Pour ATL
+wedding-qrcode.com, Atlanta's Public Notary, Spaceman Pressure Washing (see `spaceman.md`), Bonnett Life, Le'Pour ATL. ScanMingle and WeekSimmer dropped 2026-11-29.
 
 Scope: apply `CHECKLIST.md` infra items only (GSC, Bing WMT + IndexNow, schema, CWV). No channel work until promoted.
 
@@ -10,8 +10,6 @@ Scope: apply `CHECKLIST.md` infra items only (GSC, Bing WMT + IndexNow, schema, 
 | Atlanta's Public Notary | [ ] |
 | Spaceman | [ ] |
 | Bonnett Life | [ ] |
-| ScanMingle | [ ] |
-| WeekSimmer | [ ] |
 | Le'Pour ATL | [ ] |
 
 ## Muse comments — YouTube video research, 2026-11-24
