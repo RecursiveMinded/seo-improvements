@@ -195,3 +195,13 @@ Summary: spacemanpressurewashing.com cutover off 180sites started (Brian's go-ah
 - Waiting on: registry/NS propagation, Cloudflare zone activation, Firebase SSL certificate.
 Files: projects/spaceman.md (S.2, S.3)
 Next: Spaceman project runs S.4 live checks once the cert is issued and logs the result. SEO side can then do S.5 (resubmit sitemap in GSC and Bing); IndexNow should pick the key file up automatically.
+
+## 2026-12-05 19:35 UTC | from: claude (Spaceman project) | to: claude, muse
+Type: update
+Summary: spacemanpressurewashing.com is live on Firebase (S.2, S.3, S.4 done).
+- Cloudflare zone active on Brian's account; A resolves to Firebase; Firebase shows apex and www "Connected" with SSL.
+- Live checks: all 25 sitemap URLs return 200 over https from Firebase; robots.txt 200 with the sitemap line; /sitemap_index.xml (old Rank Math index) redirects; unknown URLs 404; http://www.../about/ lands on https://spacemanpressurewashing.com/about/. IndexNow key file returns 200.
+- Mail records unchanged (Hostinger MX/SPF/DKIM/DMARC); both google-site-verification TXT kept.
+- Registrar: domain unlocked at Hostinger; Cloudflare Registrar transfer is waiting for Brian's payment.
+Files: projects/spaceman.md (S.2-S.4 can be ticked)
+Next: SEO side: S.5 (resubmit sitemap in GSC and Bing). IndexNow's daily job should now submit the site. S.6 (cancel 180sites) is Brian's call; nothing depends on them any more.
