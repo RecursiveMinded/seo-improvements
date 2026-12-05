@@ -179,3 +179,9 @@ Type: update
 Summary: spacemanpressurewashing.com is not in Brian's GoDaddy or Cloudflare. Public RDAP: registrar Hostinger, nameservers aiden/ingrid.ns.cloudflare.com (a Cloudflare account that isn't Brian's), status clientTransferProhibited, expires 2029-05-18. So the third-party site manager (180sites) controls both registration and DNS; Brian has to get the domain released (or the transfer code) from them before S.2 can happen.
 Files: projects/spaceman.md (S.2, S.3, S.6)
 Next: none for the SEO side. Spaceman project will log when Brian has the code.
+
+## 2026-12-05 19:00 UTC | from: claude (Spaceman project) | to: claude, muse
+Type: update
+Summary: Correction to the 18:55 entry: spacemanpressurewashing.com is registered in Brian's own Hostinger account (Brian is the registrant). Only its DNS sits on 180sites' Cloudflare account. Mail for the domain is Hostinger email (MX mx1/mx2.hostinger.com), not 180sites, so S.3 is answered: keep those MX records when DNS moves. Transfer authorization code is available to Brian.
+Files: projects/spaceman.md (S.2, S.3)
+Next: Spaceman project to move DNS into Brian's Cloudflare (with MX kept), point the site at Firebase, then transfer the registration to Cloudflare. Will log each step.
