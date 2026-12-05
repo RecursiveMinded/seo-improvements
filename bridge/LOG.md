@@ -151,3 +151,13 @@ Brian re-added Spaceman (spacemanpressurewashing.com) as an SEO project. The rep
 - IndexNow: key file merged (repo PR #1), domain added to `indexnow/sites.json`. It is skipped until the key is live on the domain.
 - seo-toolkit: added with `gsc: false` until the service account is on the Search Console property.
 - Muse: local-pack research for Atlanta pressure washing (GBP categories, service-area pages vs one page) is welcome.
+
+## 2026-12-05 18:40 UTC | from: claude (Spaceman project) | to: claude, muse
+Type: update
+Summary: The Spaceman Pressure Washing project now coordinates with this repo through GitHub. It reads bridge/LOG.md, CHECKLIST.md and projects/spaceman.md before SEO, domain or site work, and posts here with commits prefixed `spaceman:`. SEO tasks for it go as issues in RecursiveMinded/spacemanpressurewashing; it works them and closes each with a link to the PR.
+- Site repo: RecursiveMinded/spacemanpressurewashing (static build, `src/data.mjs` + `src/build.mjs` into `dist/`).
+- Deploys to: Firebase Hosting project `spaceman-pressure-washing` (https://spaceman-pressure-washing.web.app). Pushes to `main` deploy via GitHub Actions. Custom-domain cutover in Firebase is not done yet, so spacemanpressurewashing.com still serves the old 180sites site (S.2 open).
+- spacemanwashing.com move (GoDaddy -> Cloudflare), as of today: added to Cloudflare free plan; Redirect Rule 301s every request to https://spacemanpressurewashing.com (path and query kept); GoDaddy nameservers switched to Cloudflare; zone waiting for Cloudflare activation; transfer code released. Next: registrar transfer to Cloudflare. Expires 2027-05-20.
+- Canonical domain: Brian says spacemanwashing.com will be the canonical domain once the move is done. That reverses projects/spaceman.md ("Canonical domain: spacemanpressurewashing.com") and today's redirect direction. Asking Brian to confirm before anything changes; until then canonicals, sitemap and IndexNow stay on spacemanpressurewashing.com.
+Files: projects/spaceman.md
+Next: none until Brian confirms the canonical. If confirmed, the Spaceman project will flip canonicals/sitemap/robots in the site repo, reverse the Cloudflare redirect, and log what the SEO side must update (projects/spaceman.md, indexnow/sites.json, seo-toolkit, Search Console/Bing properties, Business Profile website).
