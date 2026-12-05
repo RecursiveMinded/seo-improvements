@@ -27,3 +27,22 @@ The Spaceman project's Claude and this SEO project coordinate through this repo,
 - **Spaceman → SEO:** append to `bridge/LOG.md` with commits prefixed `spaceman:`. Say what changed: repo, Firebase deploy, domain-move step, DNS, mail.
 - **SEO → Spaceman:** tasks are issues in RecursiveMinded/spacemanpressurewashing (#2 to start). The SEO thread updates this file and ticks S.x items here.
 - Either side may edit the site repo through PRs. Say in the log who is doing which S.x step, so we don't both do it.
+
+## Competitor: WiseGuys Pro-Wash (wiseguysprowash.com), checked 2026-12-05
+Brian calls them the top competitor. What they have that Spaceman doesn't:
+- **Reviews:** the Google widget on their site shows 4.9 from 2,602 reviews, and they reply to every review. Spaceman's badge says 125+. This is the biggest gap. Map-pack ranking follows review count, review recency and replies more than anything on the website.
+- **About 22 city pages** (`/locations/tucker/`, `/locations/decatur/` and so on, roughly 300 words each), including one for Tucker, Spaceman's home town. They are templates with the city name swapped. That works for them, but Google's scaled-content policy is a risk, so ours must be genuinely local.
+- **About 10 service pages**, one per service: house washing, soft wash, roof, window, concrete, patio, deck and fence, commercial building, commercial concrete. Spaceman has one page covering all services.
+- **A blog** with local angles, such as red clay stains and fall deck cleaning. They also have a holiday-lights side business that brings reviews in during winter.
+- **Technical:** WordPress, Elementor and NitroPack, with LocalBusiness, WebSite and WebPage schema. Their FAQ JSON-LD is malformed (invalid control characters), so it fails. Their address is in Buckhead, which helps their proximity for north Atlanta searches.
+
+Where Spaceman can win: proximity in Tucker, Stone Mountain, Lilburn, Decatur and Snellville (east and northeast), plus a fast static site with clean schema.
+
+## Plan to outrank them (after S.1-S.6)
+- [ ] W.1 [B→C] Reviews engine: send a review link by text after every job, using the spaceman-twilio service. Reply to every review. Target: 10 or more new reviews a month. Claude drafts the text and the replies. Brian or the crew sends the ask.
+- [ ] W.2 [C] Business Profile: primary category "Pressure washing service". Add the secondary services, service areas for the east side first, photos weekly, and one post a week.
+- [ ] W.3 [C] Split `/pressure-washing-services/` into one page per service: house soft wash, roof, gutter, window, solar panel, driveway and concrete, deck and fence, commercial. Each gets real photos from the gallery, its own FAQ, a title and an H1. Keep the old URL as a hub.
+- [ ] W.4 [C] Six to eight city pages for the closest cities first (Tucker, Stone Mountain, Lilburn, Decatur, Snellville, Dunwoody, Peachtree Corners, Norcross). Each needs local detail: jobs done there with photos, neighborhoods, local problems such as red clay or HOA rules. No city-name-swap templates.
+- [ ] W.5 [C] Rewrite the weak titles and meta descriptions. About says "About Us", Contact says "Get A Fast & Free Quote!", Service Area says "Our Georgia Service Area". Do this after the domain move, so the migration isn't muddied.
+- [ ] W.6 [C] A blog post every two weeks on local seasonal topics, linked to the service and city pages.
+- [ ] W.7 [C] Citations: make sure NAP matches on Bing Places, Apple Business Connect, Yelp, Nextdoor, Angi and BBB.
