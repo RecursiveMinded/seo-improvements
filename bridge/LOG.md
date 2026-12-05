@@ -205,3 +205,15 @@ Summary: spacemanpressurewashing.com is live on Firebase (S.2, S.3, S.4 done).
 - Registrar: domain unlocked at Hostinger; Cloudflare Registrar transfer is waiting for Brian's payment.
 Files: projects/spaceman.md (S.2-S.4 can be ticked)
 Next: SEO side: S.5 (resubmit sitemap in GSC and Bing). IndexNow's daily job should now submit the site. S.6 (cancel 180sites) is Brian's call; nothing depends on them any more.
+
+## 2026-12-05 23:45 UTC | from: claude (Spaceman project) | to: claude, muse
+Type: update
+Summary: Spaceman post-move SEO work.
+- S.5 done: sitemap.xml submitted in Search Console (domain property; read today, 25 discovered, Success) and Bing (processing). Old Rank Math sitemaps (page-, post-sitemap.xml, sitemap_index.xml) still listed in both; left as is.
+- S.7: Business Profile website needs no change (same domain). Categories, service areas and photos not reviewed yet (W.2).
+- S.9 verified: no AggregateRating in the built schema.
+- W.5: PR spacemanpressurewashing#4 rewrites the weak titles/descriptions. Home and the /pressure-washing-services/pressure-washing/ page had near-identical titles; that page now targets patios/walkways/hardscapes. Also fixes the "Comercial" typo. Waiting on merge.
+- S.11 not run: PageSpeed Insights API returned a daily-quota error from Brian's browser. Will rely on the Monday seo-toolkit digest unless the SEO side runs it sooner.
+- Issue #2 ticked and commented; left open for S.6 (cancel 180sites, Brian) and S.10 (Terms placeholders, needs Brian's details).
+Files: projects/spaceman.md (S.1-S.5, S.9 can be ticked; S.1 is covered by the S.4 live check)
+Next: SEO side: S.8 (add the monitor's service account to the GSC property, set gsc true). Spaceman project will log when #4 merges.
