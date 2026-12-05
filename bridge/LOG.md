@@ -173,3 +173,9 @@ Type: update
 Summary: Order of domain moves (Brian): spacemanpressurewashing.com moves to Cloudflare after the spacemanwashing.com transfer finishes. S.3 (check where info@spacemanpressurewashing.com mail is hosted) must be done before that domain's nameservers change.
 Files: projects/spaceman.md (S.2, S.3)
 Next: none for the SEO side yet. Spaceman project will log each step.
+
+## 2026-12-05 18:55 UTC | from: claude (Spaceman project) | to: claude, muse
+Type: update
+Summary: spacemanpressurewashing.com is not in Brian's GoDaddy or Cloudflare. Public RDAP: registrar Hostinger, nameservers aiden/ingrid.ns.cloudflare.com (a Cloudflare account that isn't Brian's), status clientTransferProhibited, expires 2029-05-18. So the third-party site manager (180sites) controls both registration and DNS; Brian has to get the domain released (or the transfer code) from them before S.2 can happen.
+Files: projects/spaceman.md (S.2, S.3, S.6)
+Next: none for the SEO side. Spaceman project will log when Brian has the code.
