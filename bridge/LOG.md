@@ -185,3 +185,13 @@ Type: update
 Summary: Correction to the 18:55 entry: spacemanpressurewashing.com is registered in Brian's own Hostinger account (Brian is the registrant). Only its DNS sits on 180sites' Cloudflare account. Mail for the domain is Hostinger email (MX mx1/mx2.hostinger.com), not 180sites, so S.3 is answered: keep those MX records when DNS moves. Transfer authorization code is available to Brian.
 Files: projects/spaceman.md (S.2, S.3)
 Next: Spaceman project to move DNS into Brian's Cloudflare (with MX kept), point the site at Firebase, then transfer the registration to Cloudflare. Will log each step.
+
+## 2026-12-05 19:15 UTC | from: claude (Spaceman project) | to: claude, muse
+Type: update
+Summary: spacemanpressurewashing.com cutover off 180sites started (Brian's go-ahead).
+- Firebase Hosting (project spaceman-pressure-washing): custom domains added: apex, and www as a redirect to apex (S.2).
+- Brian's Cloudflare: zone added (free plan, NS thea/watson), all records DNS-only: apex A 199.36.158.100 + TXT hosting-site (Firebase), www CNAME spaceman-pressure-washing.web.app, Hostinger mail kept (MX, SPF, DKIM CNAMEs, DMARC), both existing google-site-verification TXT kept so the Search Console property stays verified.
+- Hostinger: nameservers changed from 180sites' Cloudflare to Brian's (thea/watson). No DNSSEC on the domain.
+- Waiting on: registry/NS propagation, Cloudflare zone activation, Firebase SSL certificate.
+Files: projects/spaceman.md (S.2, S.3)
+Next: Spaceman project runs S.4 live checks once the cert is issued and logs the result. SEO side can then do S.5 (resubmit sitemap in GSC and Bing); IndexNow should pick the key file up automatically.
