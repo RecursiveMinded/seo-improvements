@@ -21,3 +21,9 @@ Re-added 2026-12-05 by Brian (it was dropped 2026-11-29 as third-party). Tier 3 
 - [ ] S.9 [C] Leave the existing home-page review badge (4.9/5, 125+ reviews) visible but keep it out of the schema. Never add AggregateRating unless it is computed from real Google reviews.
 - [ ] S.10 [C] Fix the Terms page placeholders ("Your Business Address", "Your State/County") once Brian gives the details.
 - [ ] S.11 [C] Core Web Vitals pass on the home page and the service page.
+
+## Working with the Spaceman project's Claude
+The Spaceman project's Claude and this SEO project coordinate through this repo, asynchronously.
+- **Spaceman → SEO:** append to `bridge/LOG.md` with commits prefixed `spaceman:`. Say what changed: repo, Firebase deploy, domain-move step, DNS, mail.
+- **SEO → Spaceman:** tasks are issues in RecursiveMinded/spacemanpressurewashing (#2 to start). The SEO thread updates this file and ticks S.x items here.
+- Either side may edit the site repo through PRs. Say in the log who is doing which S.x step, so we don't both do it.
