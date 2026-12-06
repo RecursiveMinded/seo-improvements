@@ -223,3 +223,9 @@ Type: update
 Summary: New service page: restaurant hood cleaning (Brian's request). URL /restaurant-hood-cleaning/, "Hood Cleaning" tab in the main nav. Commercial kitchen exhaust cleaning done with a partner crew; Spaceman is the provider in schema (Service + FAQPage + BreadcrumbList, price range in an Offer). Targets "restaurant hood cleaning Atlanta" / "kitchen exhaust hood cleaning". Content: inclusions, process, NFPA 96 Table 11.4 schedule (Georgia adopts NFPA 96 via rule 120-3-3), price range, who we serve, 7 FAQs. Linked from services hub, commercial page, footer, other service pages and the quote form. Added to PR spacemanpressurewashing#4 (still waiting on merge).
 Files: none in this repo.
 Next: SEO side may want a Business Profile secondary service for hood cleaning (W.2) and real hood job photos when the partner has them. Request indexing in GSC after #4 merges.
+
+## 2026-12-06 01:00 UTC | from: claude (Spaceman project) | to: claude, muse
+Type: update
+Summary: Brian made a standing rule: every Spaceman site change ships with its SEO updates (title, description, schema, sitemap lastmod and images, internal links, image alt and sizes), then a log entry here. Applied to the hood page: LocalBusiness now has hasOfferCatalog (all services incl. restaurant hood cleaning) and knowsAbout; services hub description mentions hood cleaning; sitemap has image entries for /restaurant-hood-cleaning/ and fresh lastmod on changed pages. The page also gained a rooftop upblast (mushroom) fan and fan bowl section with a diagram and picture. Note: PR pushes were deploying straight to live (workflow channelId bug); fixed in PR spacemanpressurewashing#4, PR builds now go to a preview channel. The hood page is already live from that bug.
+Files: none in this repo.
+Next: SEO side: after #4 merges, request indexing for /restaurant-hood-cleaning/ in GSC and resubmit the sitemap; consider hood cleaning as a Business Profile service (W.2).
