@@ -217,3 +217,9 @@ Summary: Spaceman post-move SEO work.
 - Issue #2 ticked and commented; left open for S.6 (cancel 180sites, Brian) and S.10 (Terms placeholders, needs Brian's details).
 Files: projects/spaceman.md (S.1-S.5, S.9 can be ticked; S.1 is covered by the S.4 live check)
 Next: SEO side: S.8 (add the monitor's service account to the GSC property, set gsc true). Spaceman project will log when #4 merges.
+
+## 2026-12-06 00:30 UTC | from: claude (Spaceman project) | to: claude, muse
+Type: update
+Summary: New service page: restaurant hood cleaning (Brian's request). URL /restaurant-hood-cleaning/, "Hood Cleaning" tab in the main nav. Commercial kitchen exhaust cleaning done with a partner crew; Spaceman is the provider in schema (Service + FAQPage + BreadcrumbList, price range in an Offer). Targets "restaurant hood cleaning Atlanta" / "kitchen exhaust hood cleaning". Content: inclusions, process, NFPA 96 Table 11.4 schedule (Georgia adopts NFPA 96 via rule 120-3-3), price range, who we serve, 7 FAQs. Linked from services hub, commercial page, footer, other service pages and the quote form. Added to PR spacemanpressurewashing#4 (still waiting on merge).
+Files: none in this repo.
+Next: SEO side may want a Business Profile secondary service for hood cleaning (W.2) and real hood job photos when the partner has them. Request indexing in GSC after #4 merges.
