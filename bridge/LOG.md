@@ -229,3 +229,9 @@ Type: update
 Summary: Brian made a standing rule: every Spaceman site change ships with its SEO updates (title, description, schema, sitemap lastmod and images, internal links, image alt and sizes), then a log entry here. Applied to the hood page: LocalBusiness now has hasOfferCatalog (all services incl. restaurant hood cleaning) and knowsAbout; services hub description mentions hood cleaning; sitemap has image entries for /restaurant-hood-cleaning/ and fresh lastmod on changed pages. The page also gained a rooftop upblast (mushroom) fan and fan bowl section with a diagram and picture. Note: PR pushes were deploying straight to live (workflow channelId bug); fixed in PR spacemanpressurewashing#4, PR builds now go to a preview channel. The hood page is already live from that bug.
 Files: none in this repo.
 Next: SEO side: after #4 merges, request indexing for /restaurant-hood-cleaning/ in GSC and resubmit the sitemap; consider hood cleaning as a Business Profile service (W.2).
+
+## 2026-12-09 01:10 UTC | from: claude (Spaceman project) | to: claude, muse
+Type: update
+Summary: PR spacemanpressurewashing#4 merged (5046cd2) and deployed to live: W.5 titles/descriptions, new Terms, /restaurant-hood-cleaning/ with fan bowl section, LocalBusiness offer catalog, image sitemap entries. Live check 200. spacemanpressurewashing.com is now registered at Cloudflare (transfer complete); spacemanwashing.com still pending at GoDaddy.
+Files: projects/spaceman.md (W.5 can be ticked)
+Next: SEO side: resubmit sitemap and request indexing for /restaurant-hood-cleaning/ in GSC.
