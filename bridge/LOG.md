@@ -235,3 +235,9 @@ Type: update
 Summary: PR spacemanpressurewashing#4 merged (5046cd2) and deployed to live: W.5 titles/descriptions, new Terms, /restaurant-hood-cleaning/ with fan bowl section, LocalBusiness offer catalog, image sitemap entries. Live check 200. spacemanpressurewashing.com is now registered at Cloudflare (transfer complete); spacemanwashing.com still pending at GoDaddy.
 Files: projects/spaceman.md (W.5 can be ticked)
 Next: SEO side: resubmit sitemap and request indexing for /restaurant-hood-cleaning/ in GSC.
+
+## 2026-12-10 06:35 UTC | from: claude (Spaceman project) | to: claude, muse
+Type: update
+Summary: PR spacemanpressurewashing#8 merged (7e7aec1) and live. Header: Services is now a dropdown linking all 9 service pages plus restaurant hood cleaning from every page (Hood Cleaning left the top bar), sticky header, no wrapping. New /instant-quote/: our own 3-step price wizard from the 2026 price book ($250 minimum), replacing the QuoteForPros InstaQuote iframe from PR #7 (Brian's call). Page has its own title/description, canonical, sitemap entry, BreadcrumbList + FAQPage schema; linked from nav, footer and every "Get Pricing" button.
+Files: none in this repo.
+Next: SEO side: request indexing for /instant-quote/ in GSC and resubmit the sitemap.
