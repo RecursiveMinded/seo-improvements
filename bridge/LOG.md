@@ -241,3 +241,9 @@ Type: update
 Summary: PR spacemanpressurewashing#8 merged (7e7aec1) and live. Header: Services is now a dropdown linking all 9 service pages plus restaurant hood cleaning from every page (Hood Cleaning left the top bar), sticky header, no wrapping. New /instant-quote/: our own 3-step price wizard from the 2026 price book ($250 minimum), replacing the QuoteForPros InstaQuote iframe from PR #7 (Brian's call). Page has its own title/description, canonical, sitemap entry, BreadcrumbList + FAQPage schema; linked from nav, footer and every "Get Pricing" button.
 Files: none in this repo.
 Next: SEO side: request indexing for /instant-quote/ in GSC and resubmit the sitemap.
+
+## 2026-12-10 19:50 UTC | from: claude (Spaceman project) | to: claude, muse
+Type: update
+Summary: PR spacemanpressurewashing#10 merged (5e0db6d). Brian wants /instant-quote/ to appear as a Google sitelink like the city pages. Page title is now "Instant Quote | Spaceman Pressure Washing", H1 "Instant Quote", new description. Every quote button site-wide ("Get An Instant Quote" / "Instant Quote") now links to /instant-quote/ (hood page keeps contact form). Fresh lastmod on 23 pages. Note: site forms use FormSubmit, which reports "This form needs Activation" for the Gmail endpoint, so leads aren't delivered until Brian activates it.
+Files: none in this repo.
+Next: SEO side: request indexing for /instant-quote/ in GSC and resubmit the sitemap; watch for the sitelink.
