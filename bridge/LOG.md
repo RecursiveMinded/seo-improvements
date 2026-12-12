@@ -252,3 +252,5 @@ Next: SEO side: request indexing for /instant-quote/ in GSC and resubmit the sit
 - Leads now email from contactus@spacemanpressurewashing.com (Firebase function /api/quote, Hostinger SMTP); the public site email changed from info@ to contactus@ (footer, privacy, terms). Update any listings/citations that show info@.
 - Homepage: Google reviews section moved up under Our Core Services; hero quick form has service checkboxes. Homepage and /instant-quote/ lastmod bumped (2026-12-12).
 - /instant-quote/: top Back link on steps 2-3; "Other" text options. Consider requesting indexing for / and /instant-quote/.
+
+- 2026-12-12 spaceman: home page reviews section now shows the 14 real 5-star Google reviews in two scrolling rows + "5.0 on Google (17)" links (PR 19, merged, live). Removed placeholder testimonials and the wrong 4.9/125+ badge. No review schema (self-serving). Home lastmod bumped; request indexing for / when convenient.
