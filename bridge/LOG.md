@@ -247,3 +247,8 @@ Type: update
 Summary: PR spacemanpressurewashing#10 merged (5e0db6d). Brian wants /instant-quote/ to appear as a Google sitelink like the city pages. Page title is now "Instant Quote | Spaceman Pressure Washing", H1 "Instant Quote", new description. Every quote button site-wide ("Get An Instant Quote" / "Instant Quote") now links to /instant-quote/ (hood page keeps contact form). Fresh lastmod on 23 pages. Note: site forms use FormSubmit, which reports "This form needs Activation" for the Gmail endpoint, so leads aren't delivered until Brian activates it.
 Files: none in this repo.
 Next: SEO side: request indexing for /instant-quote/ in GSC and resubmit the sitemap; watch for the sitelink.
+
+## 2026-12-12 spaceman: lead email + homepage/Instant Quote updates (site PRs 13, 15-18)
+- Leads now email from contactus@spacemanpressurewashing.com (Firebase function /api/quote, Hostinger SMTP); the public site email changed from info@ to contactus@ (footer, privacy, terms). Update any listings/citations that show info@.
+- Homepage: Google reviews section moved up under Our Core Services; hero quick form has service checkboxes. Homepage and /instant-quote/ lastmod bumped (2026-12-12).
+- /instant-quote/: top Back link on steps 2-3; "Other" text options. Consider requesting indexing for / and /instant-quote/.
