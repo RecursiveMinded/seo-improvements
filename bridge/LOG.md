@@ -254,3 +254,4 @@ Next: SEO side: request indexing for /instant-quote/ in GSC and resubmit the sit
 - /instant-quote/: top Back link on steps 2-3; "Other" text options. Consider requesting indexing for / and /instant-quote/.
 
 - 2026-12-12 spaceman: home page reviews section now shows the 14 real 5-star Google reviews in two scrolling rows + "5.0 on Google (17)" links (PR 19, merged, live). Removed placeholder testimonials and the wrong 4.9/125+ badge. No review schema (self-serving). Home lastmod bumped; request indexing for / when convenient.
+- 2026-12-12 spaceman: new brand logo site-wide (/assets/img/brand/, schema logo -> logo-600.png) + huge hero logo on / (PR 20). About page: truck/trailer images replace founder photo, og:image /assets/img/fleet/spaceman-pressure-washing-truck-og.jpg, 4 fleet images in image sitemap (PR 21). Header shows "SMS text not supported" under phone. Request indexing for / and /about/.
