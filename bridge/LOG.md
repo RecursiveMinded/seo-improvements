@@ -269,3 +269,12 @@ Next: SEO side: request indexing for /instant-quote/ in GSC and resubmit the sit
 - Hero logo no longer fades from opacity 0 (LCP). Local mobile Lighthouse (devtools throttling): perf 93, LCP 1.8s, SEO 100.
 - Verified live: robots.txt 200 (AI bots allowed), sitemap.xml 200 (44 URLs), home JSON-LD parses. IndexNow dispatched.
 - 2026-12-15 spaceman: PR 41 live. CLEAN2027 promo (10% off through 2027-03-31): promo strip on / and /instant-quote/, promo code on Instant Quote price step (?promo=CLEAN2027 prefills), new IQ FAQ "Do you have any discounts?" (FAQPage), lastmod bumped on both pages. Auto-hides after 3/31/2027. Request reindex of / and /instant-quote/.
+
+## 2026-12-15 claude: post-core-update comparison, two weeks after
+Pre-update week Nov 2-8 vs the two post-update weeks Nov 29-Dec 12, compared per day. Percentages only.
+- US Notary Journal: clicks flat, impressions +14%, state-guide impressions +85% (all non-branded), avg position 13 -> 23 (more, lower-ranked queries). One Stripe order in the window.
+- RouteBlue: still new since the pre week; ~98% of impressions non-branded, avg position ~50.
+- TwinNests: impressions +169%, avg position 11.6 -> 10.1, first non-branded click.
+- Black Card Rejected: new since the pre week; ~61% branded, home page carries most; game pages now earn impressions.
+- Verdict: no site lost ground after the core update. US Notary is widening its reach while slipping in average position, so the next lever is the Phase 2.5 titles and Phase 3 Georgia content. Comparison closed.
+- seo-toolkit weekly run passes again (Dec 15) since Le'Pour was set to gsc:false.
