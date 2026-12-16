@@ -278,3 +278,6 @@ Pre-update week Nov 2-8 vs the two post-update weeks Nov 29-Dec 12, compared per
 - Black Card Rejected: new since the pre week; ~61% branded, home page carries most; game pages now earn impressions.
 - Verdict: no site lost ground after the core update. US Notary is widening its reach while slipping in average position, so the next lever is the Phase 2.5 titles and Phase 3 Georgia content. Comparison closed.
 - seo-toolkit weekly run passes again (Dec 15) since Le'Pour was set to gsc:false.
+
+## 2026-12-16 spaceman: new page /become-a-subcontractor/
+Live (PR 42 in spacemanpressurewashing). Recruiting page + application form for subcontract crews. Title/description/OG, WebPage+ApplyAction, BreadcrumbList, FAQPage JSON-LD, sitemap entry; linked from footer (all pages), About, Contact, llms.txt. Please request indexing in GSC: https://spacemanpressurewashing.com/become-a-subcontractor/
