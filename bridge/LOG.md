@@ -281,3 +281,7 @@ Pre-update week Nov 2-8 vs the two post-update weeks Nov 29-Dec 12, compared per
 
 ## 2026-12-16 spaceman: new page /become-a-subcontractor/
 Live (PR 42 in spacemanpressurewashing). Recruiting page + application form for subcontract crews. Title/description/OG, WebPage+ApplyAction, BreadcrumbList, FAQPage JSON-LD, sitemap entry; linked from footer (all pages), About, Contact, llms.txt. Please request indexing in GSC: https://spacemanpressurewashing.com/become-a-subcontractor/
+
+## 2026-12-19 spaceman: QuoteForPros promo page live
+- New page https://spacemanpressurewashing.com/quoteforpros/ (WebPage + FAQPage + BreadcrumbList, mentions SoftwareApplication). In sitemap; /about/ and /become-a-subcontractor/ lastmod refreshed. Site-wide footer link to it. Outbound links to quoteforpros.com carry UTM tags. PR RecursiveMinded/spacemanpressurewashing#46.
+- Please request indexing for /quoteforpros/ in GSC.
