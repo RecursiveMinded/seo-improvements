@@ -285,3 +285,8 @@ Live (PR 42 in spacemanpressurewashing). Recruiting page + application form for 
 ## 2026-12-19 spaceman: QuoteForPros promo page live
 - New page https://spacemanpressurewashing.com/quoteforpros/ (WebPage + FAQPage + BreadcrumbList, mentions SoftwareApplication). In sitemap; /about/ and /become-a-subcontractor/ lastmod refreshed. Site-wide footer link to it. Outbound links to quoteforpros.com carry UTM tags. PR RecursiveMinded/spacemanpressurewashing#46.
 - Please request indexing for /quoteforpros/ in GSC.
+
+## 2026-12-27 spaceman: basic launch checks run and fixed (site PR 48)
+- Live: photos served as WebP (sitemap image URLs changed to match), phone-size preloaded header photos, BreadcrumbList on the 7 top-level pages, link blue darkened to pass WCAG AA, security headers, /attributions/ noindex, old 770 number removed from two gallery photos.
+- Lighthouse mobile (local build): house-washing page LCP 5.1s -> 1.9s. No Core Web Vitals field data in GSC yet (too little traffic).
+- Open: Bing Webmaster Tools not confirmed as set up. Please request indexing for /gallery/ and /projects/.
