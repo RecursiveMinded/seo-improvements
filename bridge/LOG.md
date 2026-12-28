@@ -290,3 +290,7 @@ Live (PR 42 in spacemanpressurewashing). Recruiting page + application form for 
 - Live: photos served as WebP (sitemap image URLs changed to match), phone-size preloaded header photos, BreadcrumbList on the 7 top-level pages, link blue darkened to pass WCAG AA, security headers, /attributions/ noindex, old 770 number removed from two gallery photos.
 - Lighthouse mobile (local build): house-washing page LCP 5.1s -> 1.9s. No Core Web Vitals field data in GSC yet (too little traffic).
 - Open: Bing Webmaster Tools not confirmed as set up. Please request indexing for /gallery/ and /projects/.
+
+## 2026-12-28 spaceman: Atlanta, HOA and 4 new city pages live (site PR 43)
+- New: /service-area/atlanta-ga/, /service-area/marietta-ga/, /service-area/roswell-ga/, /service-area/alpharetta-ga/, /service-area/smyrna-ga/, /pressure-washing-services/hoa-and-property-management/. City FAQs + Service schema on all 17 city pages. Sitemap now 51 URLs.
+- Please request indexing for those six. Bing Webmaster Tools: Brian confirmed Spaceman is listed (corrects the 2026-12-27 entry).
